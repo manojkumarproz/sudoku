@@ -1,0 +1,31 @@
+.grid {
+  display: grid;
+  gap: 0;
+  background: #ffffff;
+  padding: 8px;
+  border-radius: 8px;
+  border: 2px solid #1e3a8a;
+  width: min(480px, 90vw);
+}
+.row {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 0;
+}
+.cell {
+  background: #fff;
+  border: 1px solid #d9e2ec;
+  height: 48px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f172a;
+  border-radius: 0;
+  transition: background 0.15s;
+}
+.cell:hover {
+  background: #f8fafc;
+}
+.cell.thick-right { border-right: 2px solid #1e3a8a; }
+.cell.thick-bottom { border-bottom: 2px solid #1e3a8a; }
+.cell.thick-left { border-left: 2px solid #1e3a8a; }
+.cell.thick-top { border-top: 2px solid #1e3a8a; }

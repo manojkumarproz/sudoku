@@ -1,0 +1,16 @@
+.app-shell { max-width: 1200px; margin: 0 auto; padding: 32px 16px 64px; display: grid; gap: 20px; }
+.hero { display: flex; justify-content: space-between; align-items: center; gap: 16px; background: linear-gradient(135deg, #0ea5e9, #6366f1); color: #fff; }
+.hero h1 { margin: 8px 0; }
+.hero .eyebrow { text-transform: uppercase; font-size: 12px; letter-spacing: 0.1em; margin: 0; opacity: 0.8; }
+.hero-actions { display: flex; gap: 10px; }
+.hero .primary { background: #0f172a; color: #fff; padding: 10px 16px; border-radius: 12px; font-weight: 600; }
+.hero .ghost { color: #fff; border: 1px solid rgba(255,255,255,0.4); padding: 10px 16px; border-radius: 12px; }
+
+.grid-layout { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; align-items: start; }
+@media (max-width: 900px) { .grid-layout { grid-template-columns: 1fr; } }
+
+.main-col { display: grid; gap: 16px; }
+.side-col { display: grid; gap: 16px; }
+
+input { padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; font-size: 14px; }
+button { font: inherit; }

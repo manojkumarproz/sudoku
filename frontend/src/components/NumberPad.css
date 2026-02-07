@@ -1,0 +1,4 @@
+.pad { display: grid; grid-template-columns: repeat(5, minmax(52px, 1fr)); gap: 8px; }
+.pad button { background: #0f172a; color: #fff; border: none; border-radius: 10px; padding: 12px 0; font-weight: 600; transition: transform 0.1s, box-shadow 0.2s; }
+.pad button:hover { transform: translateY(-1px); box-shadow: 0 6px 12px rgba(15, 23, 42, 0.2); }
+.pad .clear { grid-column: span 5; background: #e11d48; }
